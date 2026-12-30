@@ -1,0 +1,71 @@
+# SOULGRUB — a Dark Souls inspired GRUB2 theme
+# Every boot is a respawn. Choose your fate, Ashen One.
+
+title-text: ""
+desktop-image: "background.png"
+desktop-image-scale-method: "stretch"
+desktop-color: "#040406"
+terminal-font: "Unifont Regular 16"
+terminal-box: "terminal_*.png"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+    left = 38%
+    top = 30%
+    width = 44%
+    height = 42%
+    item_font = "DejaVu Serif 20"
+    item_color = "#c4baa8"
+    selected_item_font = "DejaVu Serif Bold 20"
+    selected_item_color = "#ffd6a0"
+    item_height = 56
+    item_padding = 14
+    item_spacing = 8
+    item_icon_space = 16
+    icon_width = 40
+    icon_height = 40
+    selected_item_pixmap_style = "select_*.png"
+    menu_pixmap_style = "terminal_*.png"
+    scrollbar = true
+    scrollbar_width = 8
+    scrollbar_thumb = "select_c.png"
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 38%
+    top = 76%
+    width = 44%
+    height = 22
+    show_text = true
+    text = "Booting in %d seconds...  Enter: light the bonfire"
+    font = "DejaVu Serif 16"
+    text_color = "#a89e8e"
+    fg_color = "#ff7a1a"
+    bg_color = "#1a120c"
+    border_color = "#6e5434"
+}
+
++ label {
+    left = 6%
+    top = 92%
+    width = 60%
+    align = "left"
+    text = "YOU DIED — press Enter to be reborn."
+    font = "DejaVu Serif Bold 18"
+    color = "#b22222"
+}
+
++ label {
+    left = 38%
+    top = 82%
+    width = 44%
+    align = "left"
+    text = "Use ↑ and ↓ to choose, Enter to boot, e to edit, c for command line."
+    font = "DejaVu Serif 14"
+    color = "#8a7f6e"
+}
